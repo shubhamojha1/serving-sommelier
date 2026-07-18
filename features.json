@@ -1,0 +1,9 @@
+{
+  "schema": {
+    "id": "string, kebab-case",
+    "behavior": "string, one sentence describing observable behavior",
+    "verification": "string, exact shell command that must succeed for this feature to be marked passing",
+    "state": "not_started | active | blocked | passing"
+  },
+  "features": []
+}

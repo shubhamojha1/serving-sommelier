@@ -1,0 +1,8 @@
+[project]
+name = "serving-sommelier"
+version = "0.1.0"
+description = "Empirical autotuner for LLM inference serving"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
